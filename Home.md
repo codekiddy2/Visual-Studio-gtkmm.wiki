@@ -6,8 +6,8 @@ This wiki will be fully updated once initial steps are done. For now here is a d
 
 Beside arrows showing dependency you can also see current status by color meaning following:
 ```
-green: Fully Re-designed solutions and projects (Master branch).
-blue: Solution and projects queued for Redesign (Redesign branch / current work)
-Red: Fully Re-designed solutions, but if anything goes wrong these need to be checked first.
-White: These solutions do not exist yet but will be added as soon as Redesign is done.
+green: Fully Re-designed solutions and projects.
+blue: Solution and projects queued for Redesign. (current work)
+Red: Fully Re-designed solutions, but under suspect.
+White: These do not exist yet but will be added soon.
 ```
