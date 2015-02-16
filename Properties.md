@@ -3,6 +3,32 @@ Following graph is in initial stage to show visually how properties inherit each
 Each solution/project you found in "projects" folder inherit exactly the same settings
 and properties in certain order depending on different things, such as against which
 target you compile (x64 or x86), and also build type (debug or release).
-Also when you build, you build each solution separately, because of that there are
-certain setting that apply only to the projects within solution, so it makes sense
-that each solution contain its own settings.
+Also when you build, you build each solution separately, and because
+not all solutions compile with "raw" settings there are
+certain settings that apply only to the projects within solution, so it makes sense
+that each solution contain its own specific settings such as common include headers,
+or ie. to disable /RTCc flag under which many projects can not pass run-time check.
+
+We "Read" the above graph like so:
+Red colored properties are first which are added to the project, of course we do not
+add them all, instead we choose our target and build type, ie. debug x64, and then
+add the base_debug_64.props to the project, which will automatically "pull" other needed
+properties.
+In second step we choose what kind of application we build, ie. DLL, and then we
+add base_dll.props to the project, which will automatically "pull" the gtk_stack property.
+Finally we add solution_name.props, ie. solution_fontconfig.props, which you then edit with
+settings specific to that solution.
+Of course not all settings apply to entry solution but there are times when some project
+can not pass tests or it need a setting specific to that project only, Only in that case
+we modify project settings individually, all other setting **MUST** be inherited by project.
+Remember, if project does not inherit all the setting then all this has absolutely no sense!
+
+And of course here are the benefits of this approach:
+when you open project settings or solution level property page you are able to quickly see
+bold settings, and figure out on which flags projects fails, or what is special
+about this project.
+
+
+
+
+
