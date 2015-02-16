@@ -28,3 +28,4 @@ packages but you can find their names in readme files of individual solutions, i
 case if you want to build these to, good luck!
 
 Make sure you visit the Properties wiki page to understand how properties are inherited.
+and also "How to build" wiki entry before doing initial steps.
