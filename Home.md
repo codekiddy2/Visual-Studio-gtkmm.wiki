@@ -11,3 +11,11 @@ blue: Solution and projects queued for Redesign. (current work)
 Red: Fully Re-designed solutions, but under suspect.
 White: These do not exist yet but will be added soon.
 ```
+
+It's worth noting in the image above that some of the projects are optional such as
+pcre and freeglut, some projects are just single headers such as unistd and dirnet,
+while others are both full projects and required to build before dependent projects.
+
+Also it's worth noting the above graph does not include wast majority of optional
+packages but you can find their names in readme files of individual solutions, in
+case if you want to build these to, good luck!
