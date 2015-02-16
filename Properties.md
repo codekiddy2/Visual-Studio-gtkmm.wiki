@@ -1,25 +1,25 @@
 Following graph is in initial stage to show visually how properties inherit each other:
 ![Visual Studio gtkmm](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/Redesign/projects/Readme/properties-graph.png)
 Each solution/project you found in "projects" folder inherit exactly the same settings
-and properties in certain order depending on different things, such as against which
-target you compile (x64 or x86), and also build type (debug or release).
-Also when you build, you build each solution separately, and because
-not all solutions compile with "raw" settings there are
+and properties in certain order depending on different things:
+such as against which
+* The target against which you compile (x64 or x86)
+* Build type (debug or release).
+* Also when you build, you build each solution separately, and because
+not all solutions compile with the above "raw" settings there are
 certain settings that apply only to the projects within solution, so it makes sense
 that each solution contain its own specific settings such as common include headers,
 or ie. to disable /RTCc flag under which many projects can not pass run-time check.
 
 We "Read" the above graph like so:
 
-Red colored properties are first which are added to the project, of course we do not
+* Red colored properties are first which are added to the project, of course we do not
 add them all, instead we choose our target and build type, ie. debug x64, and then
 add the base_debug_64.props to the project, which will automatically "pull" other needed
 properties.
-
-In second step we choose what kind of application we build, ie. DLL, and then we
+*In second step we choose what kind of application we build, ie. DLL, and then we
 add base_dll.props to the project, which will automatically "pull" the gtk_stack property.
-
-Finally we add solution_name.props, ie. solution_fontconfig.props, which you then edit with
+* Finally we add solution_name.props, ie. solution_fontconfig.props, which you then edit with
 settings specific to that solution.
 
 Of course not all settings apply to entry solution but there are times when some project
