@@ -33,14 +33,16 @@ ie. **D:\GitHub\Visual-Studio-gtkmm\projects\"package-name-package-version".**
 * Once you do so open up Visual Studio solution from **msvc-120** folder and follow instructions,
 each solution has a "readme file" with information what to do...
 * Because this projects are not fully finished yet, make sure you check each solution and/or project before hitting the "Build" button, to make sure it follows the rules from property pages.
+* Some projects and/or solutions already have some non-default settings, make sure you understand
+what these do by reading the [MSDN](https://msdn.microsoft.com/en-us/) pages on how to use MSVC compiler and other stuff that comes with Visual Studio 2013.
 * Make sure you run test projects after successful compilation in order to be sure that everything
 works as it should, for example you definitely do not want to go back from GTK+ to gettext and recompile
 everything just because you missed something.
 
 You will need to check following macros found in certain properties:
-* DRIVE (the drive letter on which your cloned repository resides)
-* REPO_DIR (the path to the repository)
-* SRC_DIR) (the path to the sources)
+* **DRIVE**    (the drive letter on which your cloned repository resides)
+* **REPO_DIR** (the path to the repository)
+* **SRC_DIR**  (the path to the sources)
 
 eventhough these macros are already set, you will need to ensure they are correct just in case
 If I miss-configured something.
