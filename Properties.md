@@ -15,7 +15,7 @@ or ie. to disable /RTCc flag under which many projects can not pass run-time che
 
 We "Read" the above graph like so:
 
-* Red colored properties are first which are added to the project, of course we do not
+* Red colored properties are first which are added first to the project, of course we do not
 add them all, instead we choose our target and build type, ie. debug x64, and then
 add the base_debug_64.props to the project, which will automatically "pull" other needed
 properties.
