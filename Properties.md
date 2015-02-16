@@ -23,11 +23,13 @@ properties.
 add base_dll.props to the project, which will automatically "pull" the gtk_stack property.
 * Finally we add solution_name.props, ie. solution_fontconfig.props, which you then edit with
 settings specific to that solution.
-
-Of course not all settings apply to entry solution but there are times when some project
+* Of course not all settings apply to entry solution but there are times when some project
 can not pass tests or it need a setting specific to that project only, Only in that case
 we modify project settings individually, all other settings **MUST** be inherited by the project.
+
 Remember, if project does not inherit all the setting then all this has absolutely no sense!
+If project does not respect inherited values our compilation will be fooled by "hidden"
+settings, and debugging will be extremely hard.
 
 And of course here are the benefits of this approach:
 * When you open project settings or solution level property page you are able to quickly see
@@ -41,6 +43,7 @@ about this project.
    $(TargetName).dll.exp (export library)
    $(TargetName).dll     (shared library)
 ```
+* only one compiler version is used to compile
 * all outputs share exactly the same compiler settings
 * single setting modification on low level properties has indirect impact
 on all the projects.
