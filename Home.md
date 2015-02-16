@@ -1,5 +1,7 @@
 Welcome to the Visual-Studio-gtkmm wiki!
-This wiki will be fully updated once initial steps are done. For now here is a dependency graph:
+Here you will find a dependency graph and how to read it.
+Make sure you also visit the Properties wiki page to understand how properties are inherited,
+and also "How to build" wiki entry before doing initial steps.
 
 **HINT:** right click on image and "open image in new tab" to see enlarged version!
 ![gtkmm dpendency](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/Redesign/projects/Readme/dependency-graph.png)
@@ -26,6 +28,3 @@ while others are both full projects and required to build before dependent proje
 Also it's worth noting the above graph does not include wast majority of optional
 packages but you can find their names in readme files of individual solutions, in
 case if you want to build these to, good luck!
-
-Make sure you visit the Properties wiki page to understand how properties are inherited.
-and also "How to build" wiki entry before doing initial steps.
