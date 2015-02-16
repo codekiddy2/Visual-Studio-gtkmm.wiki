@@ -29,7 +29,7 @@ before building your first project:
 * Each solution has a readme with package version and link to the official website
 containing the package you need.
 * Download and extract packages into **D:\GitHub\Visual-Studio-gtkmm\projects\**
-ie. **D:\GitHub\Visual-Studio-gtkmm\projects\<extracted-package-name-package-version>.**
+ie. **D:\GitHub\Visual-Studio-gtkmm\projects\\<extracted-package-name-package-version>.**
 * Once you do so open up Visual Studio solution from **msvc-120** folder and follow instructions,
 each solution has a "readme file" with information what to do...
 * Because this projects are not fully finished yet, make sure you check each solution and/or project before hitting the "Build" button, to make sure it follows the rules from property pages.
