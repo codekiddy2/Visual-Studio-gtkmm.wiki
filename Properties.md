@@ -34,10 +34,10 @@ about this project.
 * all outputs share the same CRT
 * all libraries/dll's share common naming converntion and extension:
 ```
-   <output name>*.lib     (static library)
-   <output name>*.dll.lib (import library)
-   <output name>*.dll.exp (export library)
-   <output name>*.dll     (shared library)
+   $(TargetName).lib     (static library)
+   $(TargetName).dll.lib (import library)
+   $(TargetName).dll.exp (export library)
+   $(TargetName).dll     (shared library)
 ```
 * all outputs share exactly the same compiler settings
 * single setting modification on low level properties has indirect impact
