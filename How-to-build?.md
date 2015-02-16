@@ -5,7 +5,7 @@ to install into some path that does **NOT** contain spaces.
 for example: **C:\MyStuff**
 
 ```
-Windows SDK (recommended to install before Visual Studio)
+Windows SDK 8.1 (recommended to install before Visual Studio 2013)
 Visual Studio 2013
 CMake
 nasm assembler
@@ -48,5 +48,12 @@ eventhough these macros are already set, you will need to ensure they are correc
 If I miss-configured something.
 The Drive and Repo directory macros are set only once, while sources directory must be set for
 each solution separately.
+
+Keep in mind that there are some projects which can not be built by just hitting the "Build" button
+and expecting Visual Studio will do the rest, some sources need to be configured by using
+configuration files which you will find in configuration directory inside msvc-120 folder.
+See readme of solution in question to learn how to configure.
+It is possible that some of these files are outdated so you may need to check their contents in case
+of errors.
 
 This should be enough information to let you get started, more will be added in the future. Good luck!
