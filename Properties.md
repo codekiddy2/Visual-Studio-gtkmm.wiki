@@ -5,7 +5,6 @@ Following graph is in initial stage to show visually how properties inherit each
 
 Each solution/project you found in "projects" folder inherit exactly the same settings
 and properties in certain order depending on different things:
-such as against which
 * The target against which you compile (x64 or x86)
 * Build type (debug or release).
 * Also when you build, you build each solution separately, and because
