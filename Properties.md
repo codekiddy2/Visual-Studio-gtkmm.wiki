@@ -19,7 +19,7 @@ We "Read" the above graph like so:
 add them all, instead we choose our target and build type, ie. debug x64, and then
 add the base_debug_64.props to the project, which will automatically "pull" other needed
 properties.
-*In second step we choose what kind of application we build, ie. DLL, and then we
+* In second step we choose what kind of application we build, ie. DLL, and then we
 add base_dll.props to the project, which will automatically "pull" the gtk_stack property.
 * Finally we add solution_name.props, ie. solution_fontconfig.props, which you then edit with
 settings specific to that solution.
