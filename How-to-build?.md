@@ -20,7 +20,7 @@ GVim (You definitely do not want to read open source readme files with notepad)
 ```
 
 Once you have all these tools, make sure you both read, and fully understand
-project dependency and properties inheritance by reading the appropriate wiki entries.
+project dependencies and properties inheritance by reading the appropriate wiki entries.
 
 Now when you understand how to resolve dependencies and in which order to build read following
 before building your first project:
