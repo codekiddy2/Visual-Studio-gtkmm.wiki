@@ -1,0 +1,49 @@
+Before building these projects some initial steps should be done:
+
+Here is a list minimum required tools some of which you will need
+to install into some path that does **NOT** contain spaces.
+for example: **C:\MyStuff**
+
+```
+Windows SDK (recommended to install before Visual Studio)
+Visual Studio 2013
+CMake
+nasm assembler
+mozilla-build
+Python3
+7-Zip (do not use Windows zip, WinRar and such, 7-Zip only!)
+```
+And also few additional tools:
+```
+Debugging Symbols
+GVim (You definitely do not want to read open source readme files with notepad)
+```
+
+Once you have all these tools, make sure you both read, and fully understand
+project dependency and properties inheritance by reading the appropriate wiki entries.
+
+Now when you understand how to resolve dependencies and in which order to build read following
+before building your first project:
+* Clone this repository so that you end up with **D:\GitHub\Visual-Studio-gtkmm\**
+* The above is important because many projects and settings depend on this fixed path!
+* Each solution has a readme with package version and official link to the website
+containing the package you need.
+* Once you do so download and extract packages into **D:\GitHub\Visual-Studio-gtkmm\projects\**
+ie. D:\GitHub\Visual-Studio-gtkmm\projects\<extracted-package-name-package-version>.
+* Once you do so open up Visual Studio solution from **msvc-120** folder and follow instructions,
+each solution has a "readme file" with information what to do...
+* Because this project is not finished yet, make sure you check each solution and/or project before hitting
+the "Build" button, to make sure it follows the rules from property pages.
+* Make sure you run test projects after successful compilation in order to be sure that everything
+works as it should, for example you definitely do not want to go back from GTK+ to gettext and recompile
+everything just because you missed something.
+
+You will need to check following macros found in certain properties:
+* DRIVE (the drive letter on which your cloned repository resides)
+* REPO_DIR (the path to the repository)
+* SRC_DIR) (the path to the sources)
+
+eventhough these macros are already set, you will need to ensure they are correct just in case
+If I miss-configured something.
+
+This should be enough information to let you get started, more will be added in the future. Good luck!
