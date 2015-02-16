@@ -19,3 +19,5 @@ while others are both full projects and required to build before dependent proje
 Also it's worth noting the above graph does not include wast majority of optional
 packages but you can find their names in readme files of individual solutions, in
 case if you want to build these to, good luck!
+
+Make sure you visit the Properties wiki page to understand how properties are inherited.
