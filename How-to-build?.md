@@ -46,5 +46,7 @@ You will need to check following macros found in certain properties:
 
 eventhough these macros are already set, you will need to ensure they are correct just in case
 If I miss-configured something.
+The Drive and Repo directory macros are set only once, while sources directory must be set for
+each solution separately.
 
 This should be enough information to let you get started, more will be added in the future. Good luck!
