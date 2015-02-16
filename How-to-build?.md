@@ -32,8 +32,7 @@ containing the package you need.
 ie. D:\GitHub\Visual-Studio-gtkmm\projects\<extracted-package-name-package-version>.
 * Once you do so open up Visual Studio solution from **msvc-120** folder and follow instructions,
 each solution has a "readme file" with information what to do...
-* Because this project is not finished yet, make sure you check each solution and/or project before hitting
-the "Build" button, to make sure it follows the rules from property pages.
+* Because this projects are not fully finished yet, make sure you check each solution and/or project before hitting the "Build" button, to make sure it follows the rules from property pages.
 * Make sure you run test projects after successful compilation in order to be sure that everything
 works as it should, for example you definitely do not want to go back from GTK+ to gettext and recompile
 everything just because you missed something.
