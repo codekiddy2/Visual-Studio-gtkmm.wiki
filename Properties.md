@@ -24,13 +24,22 @@ settings specific to that solution.
 
 Of course not all settings apply to entry solution but there are times when some project
 can not pass tests or it need a setting specific to that project only, Only in that case
-we modify project settings individually, all other setting **MUST** be inherited by project.
+we modify project settings individually, all other settings **MUST** be inherited by the project.
 Remember, if project does not inherit all the setting then all this has absolutely no sense!
 
 And of course here are the benefits of this approach:
-when you open project settings or solution level property page you are able to quickly see
+1. When you open project settings or solution level property page you are able to quickly see
 bold settings, and figure out on which flags projects fails, or what is special
 about this project.
+2. all outputs share the same CRT
+3. all libraries/dll's share common naming converntion and extension:
+   <output name>*.lib     (static library)
+   <output name>*.dll.lib (import library)
+   <output name>*.dll.exp (export library)
+   <output name>*.dll     (shared library)
+4. all outputs share exactly the same compiler settings
+5. single setting modification on low level properties has indirect impact
+on all the projects.
 
 
 
