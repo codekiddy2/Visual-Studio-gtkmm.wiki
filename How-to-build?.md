@@ -1,6 +1,6 @@
 Before building these projects some initial steps should be done:
 
-Here is a list minimum required tools some of which you will need
+Here is a list minimum required tools which you will need
 to install into some path that does **NOT** contain spaces.
 for example: **C:\MyStuff**
 
