@@ -1,6 +1,8 @@
 Following graph is in initial stage to show visually how properties inherit each other:
-**HINT:** right click on image and "open in new tab" to see enlarged version!
+
 ![Visual Studio gtkmm](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/Redesign/projects/Readme/properties-graph.png)
+**HINT:** right click on image and "open in new tab" to see enlarged version!
+
 Each solution/project you found in "projects" folder inherit exactly the same settings
 and properties in certain order depending on different things:
 such as against which
