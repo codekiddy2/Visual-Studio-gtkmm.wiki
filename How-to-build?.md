@@ -26,9 +26,10 @@ Now when you understand how to resolve dependencies and in which order to build 
 before building your first project:
 * Clone this repository so that you end up with **D:\GitHub\Visual-Studio-gtkmm\**
 * The above is important because many projects and settings depend on this fixed path!
-* Each solution has a readme with package version and official link to the website
+* Each solution has a readme with package version and link to the official website
 containing the package you need.
-* Once you do so download and extract packages into **D:\GitHub\Visual-Studio-gtkmm\projects\**
+* Once you do so download and extract packages into
+**D:\GitHub\Visual-Studio-gtkmm\projects\**
 ie. D:\GitHub\Visual-Studio-gtkmm\projects\<extracted-package-name-package-version>.
 * Once you do so open up Visual Studio solution from **msvc-120** folder and follow instructions,
 each solution has a "readme file" with information what to do...
