@@ -8,14 +8,13 @@ and also "How to build" wiki entry before doing initial steps.
 
 Beside arrows showing dependency you can also see current status by color meaning following:
 ```
-green: Fully Re-designed solutions and projects.
-blue: Solution and projects queued for Redesign. (current work)
-Red: Fully Re-designed solutions, but under suspect.
+green: Finished and tested solutions.
+blue: Queued for Redesign, but functional. (current work)
+Red: These solutions fail on run-time (fix needed).
 White: These do not exist yet but will be added soon.
 ```
 
-What means "Fully Re-designed"?
-* The "green" projects follow special rules, on which you should read more about
+* The "green" projects follow special rules, on which you can read more about
 on Properties wiki (second link above)
 * You are advised to understand how properties work in case you start to build
 solutions that are marked with color other than green, so that you can adjust
