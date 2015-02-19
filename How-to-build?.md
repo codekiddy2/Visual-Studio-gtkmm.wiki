@@ -12,12 +12,17 @@ nasm assembler
 mozilla-build
 Python3
 7-Zip (do not use Windows zip, WinRar and such, 7-Zip only!)
+MSYS2 (used to compile icons...)
 ```
 And also few additional tools:
 ```
 Debugging Symbols
 GVim (You definitely do not want to read open source readme files with notepad)
 ```
+
+Note about above MSYS2, it is hard to build icons with mozilla-build system because
+mozilla-build has outdated tools, with MSYS2 you can install most recent tools
+needed to compile gnome-icon-theme... (more info in project folder).
 
 Once you have all these tools, make sure you both read, and fully understand
 project dependencies and properties inheritance by reading the appropriate wiki entries.
