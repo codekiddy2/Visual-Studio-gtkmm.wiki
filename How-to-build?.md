@@ -38,7 +38,7 @@ each solution has a "readme file" with information what to do...
 keep in mind that some projects both, do not inherit nor override any settings, and these are the most
 hard to detect, so take your time to inspect these. (it's time consuming task, but I hope to finish that one day)
 * Some projects and/or solutions already have some non-default settings, make sure you understand
-what these do by reading the [MSDN](https://msdn.microsoft.com/en-us/) pages on how to use MSVC compiler and other stuff that comes with Visual Studio 2013.
+what these do before changing them by reading the [MSDN](https://msdn.microsoft.com/en-us/) pages on how to use MSVC compiler and other stuff that comes with Visual Studio 2013.
 * Make sure you run test projects after successful compilation in order to be sure that everything
 works as it should, for example you definitely do not want to go back from GTK+ to gettext and recompile
 everything just because you missed something.
