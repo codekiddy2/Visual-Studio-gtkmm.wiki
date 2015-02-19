@@ -34,6 +34,9 @@ ie. **D:\GitHub\Visual-Studio-gtkmm\projects\"package-name-package-version".**
 * Once you do so open up Visual Studio solution from **msvc-120** folder and follow instructions,
 each solution has a "readme file" with information what to do...
 * Because this projects are not fully finished yet, make sure you check each solution and/or project before hitting the "Build" button, to make sure it follows the rules from property pages.
+* Eventhough it may look like project inherits all the rules because there are no bold settings present
+keep in mind that some projects both, do not inherit nor override any settings, and these are the most
+hard to detect, so take your time to inspect these. (it's time consuming task, but I hope to finish that one day)
 * Some projects and/or solutions already have some non-default settings, make sure you understand
 what these do by reading the [MSDN](https://msdn.microsoft.com/en-us/) pages on how to use MSVC compiler and other stuff that comes with Visual Studio 2013.
 * Make sure you run test projects after successful compilation in order to be sure that everything
