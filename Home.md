@@ -8,7 +8,7 @@ and also "How to build" wiki entry before doing initial steps.
 
 Beside arrows showing dependency you can also see current status by color meaning following:
 ```
-green: Finished and tested solutions.
+green: Finished and/or tested solutions.
 blue: Queued for Redesign, but functional. (current work)
 Red: These solutions fail on run-time (fix needed).
 White: These do not exist yet but will be added soon.
