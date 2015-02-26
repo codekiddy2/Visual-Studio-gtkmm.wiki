@@ -29,7 +29,7 @@ project dependencies and properties inheritance by reading the appropriate wiki 
 
 Now when you understand how to resolve dependencies and in which order to build read following
 before building your first project:
-* You will find 2 branches here, the master is updated weekly or monthly, and does not fully work, if you want most recent stuff checkout Redesign branch on which I'm actively working.
+* You will find 2 branches here, the master is updated weekly or monthly, and it fully works, if you want most recent stuff checkout Redesign branch which is updated more frequently.
 * Clone this repository so that you end up with **D:\GitHub\Visual-Studio-gtkmm\**
 * The above is important because many projects and settings depend on this fixed path!
 * Each solution has a readme with package version and link to the official website
