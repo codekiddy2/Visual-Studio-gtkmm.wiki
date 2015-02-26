@@ -1,4 +1,4 @@
-Following graph is in initial stage to show visually how properties inherit each other:
+Following graph show's visually how properties inherit each other:
 
 ![Visual Studio gtkmm](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/Redesign/projects/Readme/properties-graph.png)
 **HINT:** right click on image and "open in new tab" to see enlarged version!
