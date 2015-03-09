@@ -19,13 +19,16 @@ We "Read" the above graph like so:
 add them all, instead we choose our target and build type, ie. debug x64, and then
 add the base_debug_64.props to the project, which will automatically "pull" other needed
 properties.
-* In second step we choose what kind of application we build, ie. DLL, and then we
+* In second step (blue colored) we choose what kind of application we build, ie. DLL, and then we
 add base_dll.props to the project, which will automatically "pull" the gtk_stack property.
-* Finally we add solution_name.props, ie. solution_fontconfig.props, which you then edit with
+* Finally (green colored) we add solution_name.props, ie. solution_fontconfig.props, which you then edit with
 settings specific to that solution.
 * Of course not all settings apply to entry solution but there are times when some project
 can not pass tests or it need a setting specific to that project only, Only in that case
 we modify project settings individually, all other settings **MUST** be inherited by the project.
+* White colored properties are not used during compilation, their purpose is to build projects once all
+the libraries are built. There are Visual Studio project templates which you can use to build final projects,
+these templates use only white colored properties.
 
 Remember, if project does not inherit all the setting then all this has absolutely no sense!
 If project does not respect inherited values our compilation will be fooled by "hidden"
