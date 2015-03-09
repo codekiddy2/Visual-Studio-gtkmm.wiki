@@ -13,8 +13,9 @@ certain settings that apply only to the projects within solution, so it makes se
 that each solution contain its own specific settings such as common include headers,
 or ie. to disable /RTCc flag under which many projects can not pass run-time check.
 
-We "Read" the above graph like so: 
-(NOTE: following steps are already set, no need to change anything)
+We "Read" the above graph like so:
+
+(**NOTE:** following steps are already set, no need to change anything)
 
 * Red colored properties are first which are added first to the project, of course we do not
 add them all, instead we choose our target and build type, ie. debug x64, and then
