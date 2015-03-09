@@ -1,1 +1,0 @@
-http://gtkmm-installation.blogspot.com/
