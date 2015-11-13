@@ -10,7 +10,7 @@ Beside arrows showing dependency you can also see current status by color meanin
 ```
 green: Finished and/or tested solutions.
 blue: Unfinished solutions, but functional.
-Red: These solutions fail on run-time (fix needed).
+Red: These solutions might fail on run-time (be carefull).
 White: These do not exist yet but will be added one day.
 ```
 
