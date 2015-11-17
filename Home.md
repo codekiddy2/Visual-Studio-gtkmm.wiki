@@ -1,7 +1,7 @@
 **Welcome to the Visual-Studio-gtkmm wiki!**
 
 These wiki pages are here to help you get started building [GTKMM 3.xx](http://www.gtkmm.org/en/)
-and all it's [dependencies](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/msvc-140/Readme/dependency-graph.png)
+and all it's [dependencies](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/msvc-140/readme/images/dependency%20graph.png)
 with [Visual Studio 2015](https://www.visualstudio.com/en-us/products/vs-2015-product-editions.aspx)
 
 Please note that this wiki assumes you have low background knowelege
