@@ -1,29 +1,34 @@
-Welcome to the Visual-Studio-gtkmm wiki!
-Here you will find a dependency graph and how to read it.
-Make sure you also visit the Properties wiki page to understand how properties are inherited,
-and also "How to build" wiki entry before doing initial steps.
+**Welcome to the Visual-Studio-gtkmm wiki!**
 
-**HINT:** right click on image and "open image in new tab" to see enlarged version!
-![gtkmm dpendency](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/Redesign/projects/Readme/dependency-graph.png)
+These wiki pages are here to help you get started building ![GTKMM 3.xx](http://www.gtkmm.org/en/)
+and all it's ![dependencies](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/msvc-140/Readme/dependency-graph.png)
+with ![Visual Studio 2015](https://www.visualstudio.com/en-us/products/vs-2015-product-editions.aspx)
 
-Beside arrows showing dependency you can also see current status by color meaning following:
-```
-green: Finished and/or tested solutions.
-blue: Unfinished solutions, but functional.
-Red: These solutions might fail on run-time (be carefull).
-White: These do not exist yet but will be added one day.
-```
+Please note that this wiki assumes you have low background knowelege
+about compiling in general, you don't have to follow this wiki if
+you feel you're skilled enough to figure out things on your own.
 
-* The "green" projects follow special rules, on which you can read more about
-on Properties wiki (second link above)
-* You are advised to understand how properties work in case you start to build
-solutions that are marked with color other than green, so that you can adjust
-them according to these simple rules.
+I will give my best to explain as much as possible.
 
-It's worth noting in the image above that some of the projects are optional such as
-pcre and freeglut, some projects are just single headers such as unistd and dirnet,
-while others are both full projects and required to build before dependent projects.
+The wiki is split into several pages, you can switch between them
+by using the links here on the right under "Pages"
 
-Also it's worth noting the above graph does not include wast majority of optional
-packages but you can find their names in readme files of individual solutions, in
-case if you want to build these to, good luck!
+For the sake of easier understanding we'll call them steps that need to be done.
+
+Steps should be taken in some order so here they are:
+
+>Step 1
+The very first step is to start by reading "Preparation" wiki page first.
+that page will help you to set up your ![development environment](https://en.wikipedia.org/wiki/Deployment_environment)
+
+Without proper development environment we will not get anywhere.
+
+>Step 2
+Afterwards you should read the "Properties" wiki page.
+that page will explain you what Visual Studio properties are
+and why we use them so much in Visual-Studio-gtkmm
+
+>Step 4
+Once you have development environment set up and you understand how stuff works
+you're ready to start building dependencies one by one until you finish at building GTKMM.
+Go on and read "Building" wiki page!

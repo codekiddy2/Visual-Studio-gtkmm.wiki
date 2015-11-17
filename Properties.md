@@ -1,7 +1,23 @@
-Following graph show's visually how properties inherit each other:
+**Why do I need to read about properties?**
 
-![Visual Studio gtkmm](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/Redesign/projects/Readme/properties-graph.png)
+Visual-Studio-gtkmm projects heavily depend on properties, they help configure
+settings that are common to all projects or to certain projects.
+
+To read more what they are see ![This link](https://msdn.microsoft.com/en-us/library/ms171352.aspx)
+
+In Visual-Studio-gtkmm each project inherits multiple properties, some of these
+are common to all projects within solution (solution level property)
+some are common to dll's, some are common to debug/release build and so on and so forth.
+
+The difference between building so many projects without properties or with is like walking around the globe
+by foot vs flying by plane.
+
+How properties inherit each other is best explained by looking at the image below:
+
 **HINT:** right click on image and "open in new tab" to see enlarged version!
+
+![Visual Studio gtkmm](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/msvc-140/readme/images/properties%20graph.png)
+
 
 Each solution/project you found in "projects" folder inherit exactly the same settings
 and properties in certain order depending on different things:
@@ -52,8 +68,3 @@ about this project.
 * all outputs share exactly the same compiler settings
 * single setting modification on low level properties has indirect impact
 on all the projects.
-
-
-
-
-
