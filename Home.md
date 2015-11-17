@@ -17,20 +17,24 @@ For the sake of easier understanding we'll call them steps that need to be done.
 
 Steps should be taken in some order so here they are:
 
->Step 1
 
-The very first step is to start by reading "Preparation" wiki page first.
+**Step 1**
+
+The very first step is to start by reading [Preparation](https://github.com/codekiddy2/Visual-Studio-gtkmm/wiki/Preparation)
+wiki page first.
 that page will help you to set up your [development environment](https://en.wikipedia.org/wiki/Deployment_environment)
 
 Without proper development environment we will not get anywhere.
 
->Step 2
+
+**Step 2**
 
 Afterwards you should read the "Properties" wiki page.
 that page will explain you what Visual Studio properties are
 and why we use them so much in Visual-Studio-gtkmm
 
->Step 3
+
+**Step 3**
 
 Once you have development environment set up and you understand how stuff works
 you're ready to start building dependencies one by one until you finish at building GTKMM.
