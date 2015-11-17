@@ -9,7 +9,7 @@ Do not install any of them yet.
 
 * Visual Studio 2015 [link](https://www.visualstudio.com/en-us/products/vs-2015-product-editions.aspx)
 * Visual Studio Code [link](https://code.visualstudio.com/)
-* Windows debugging symbols ![link](https://msdn.microsoft.com/en-us/windows/hardware/gg463028.aspx)
+* Windows debugging symbols [link](https://msdn.microsoft.com/en-us/windows/hardware/gg463028.aspx)
 * CMake [link](https://cmake.org/)
 * nasm assembler [link](http://www.nasm.us/)
 * mozilla-build [link](https://wiki.mozilla.org/MozillaBuild)
@@ -37,7 +37,7 @@ It's not that 7-zip is better or something but there are many cases where
 various extraction utilities don't do stuff the way we need, long story short
 please do not ignore these suggestions here, I'm serious, it's not worth frustration!
 
-To read more which projects depend on which tools please see This [Link](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/configuration.md)
+To read more which projects depend on which tools please see [This Link](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/configuration.md)
 
 
 **Step 2**

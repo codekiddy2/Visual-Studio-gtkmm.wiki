@@ -3,7 +3,7 @@
 Visual-Studio-gtkmm projects heavily depend on properties, they help configure
 settings that are common to all projects or to certain projects.
 
-To read more what they are see ![This link](https://msdn.microsoft.com/en-us/library/ms171352.aspx)
+To read more what they are see [This link](https://msdn.microsoft.com/en-us/library/ms171352.aspx)
 
 In Visual-Studio-gtkmm each project inherits multiple properties, some of these
 are common to all projects within solution (solution level property)
@@ -16,7 +16,7 @@ How properties inherit each other is best explained by looking at the image belo
 
 **HINT:** right click on image and "open in new tab" to see enlarged version!
 
-![Visual Studio gtkmm](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/msvc-140/readme/images/properties%20graph.png)
+[Visual Studio gtkmm](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/msvc-140/readme/images/properties%20graph.png)
 
 
 Each solution/project you found in "projects" folder inherit exactly the same settings
