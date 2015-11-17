@@ -1,8 +1,8 @@
 **Welcome to the Visual-Studio-gtkmm wiki!**
 
-These wiki pages are here to help you get started building ![GTKMM 3.xx](http://www.gtkmm.org/en/)
-and all it's ![dependencies](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/msvc-140/Readme/dependency-graph.png)
-with ![Visual Studio 2015](https://www.visualstudio.com/en-us/products/vs-2015-product-editions.aspx)
+These wiki pages are here to help you get started building [GTKMM 3.xx](http://www.gtkmm.org/en/)
+and all it's [dependencies](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/msvc-140/Readme/dependency-graph.png)
+with [Visual Studio 2015](https://www.visualstudio.com/en-us/products/vs-2015-product-editions.aspx)
 
 Please note that this wiki assumes you have low background knowelege
 about compiling in general, you don't have to follow this wiki if
@@ -19,7 +19,7 @@ Steps should be taken in some order so here they are:
 
 >Step 1
 The very first step is to start by reading "Preparation" wiki page first.
-that page will help you to set up your ![development environment](https://en.wikipedia.org/wiki/Deployment_environment)
+that page will help you to set up your [development environment](https://en.wikipedia.org/wiki/Deployment_environment)
 
 Without proper development environment we will not get anywhere.
 
