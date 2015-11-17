@@ -7,15 +7,15 @@ Here is a list of tools that we need, please download
 only latest stable version of tools.
 Do not install any of them yet.
 
-* Visual Studio 2015 ![link](https://www.visualstudio.com/en-us/products/vs-2015-product-editions.aspx)
-* Visual Studio Code ![link](https://code.visualstudio.com/)
+* Visual Studio 2015 [link](https://www.visualstudio.com/en-us/products/vs-2015-product-editions.aspx)
+* Visual Studio Code [link](https://code.visualstudio.com/)
 * Windows debugging symbols ![link](https://msdn.microsoft.com/en-us/windows/hardware/gg463028.aspx)
-* CMake ![link](https://cmake.org/)
-* nasm assembler ![link](http://www.nasm.us/)
-* mozilla-build ![link](https://wiki.mozilla.org/MozillaBuild)
-* Python3 ![link](https://www.python.org/)
-* 7-Zip ![link](http://www.7-zip.org/)
-* MSYS2 ![link](https://msys2.github.io/)
+* CMake [link](https://cmake.org/)
+* nasm assembler [link](http://www.nasm.us/)
+* mozilla-build [link](https://wiki.mozilla.org/MozillaBuild)
+* Python3 [link](https://www.python.org/)
+* 7-Zip [link](http://www.7-zip.org/)
+* MSYS2 [link](https://msys2.github.io/)
 
 You might already have some of these tools installed on your machine,
 or you might also have some other tools that do the same thing as those
@@ -37,7 +37,7 @@ It's not that 7-zip is better or something but there are many cases where
 various extraction utilities don't do stuff the way we need, long story short
 please do not ignore these suggestions here, I'm serious, it's not worth frustration!
 
-To read more which projects depend on which tools please see This ![Link](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/configuration.md)
+To read more which projects depend on which tools please see This [Link](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/configuration.md)
 
 
 **Step 2**
@@ -52,7 +52,7 @@ that they depend on certain settings.
 
 **Step 3**
 
-Download my repository ![link](https://github.com/codekiddy2/Visual-Studio-gtkmm)
+Download my repository [link](https://github.com/codekiddy2/Visual-Studio-gtkmm)
 click on "Download ZIP" button and extract contents to D:\Github.
 You should end up with following:
 
@@ -63,15 +63,15 @@ how to adjust projects and properties to use different paths.
 
 **Step 4**
 
-See ![Directory structure] to learn which additional directories you need
-to create inside D:\Github
+See [Directory structure](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/directories.md)
+to learn which additional directories you need to create inside D:\Github
 Please create them before proceeding to next step!
 
 
 **Step 5**
 
 We need to set up system locale
-See ![Locale Setup](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/locale.md)
+See [Locale Setup](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/locale.md)
 
 
 **Step 7**
@@ -79,8 +79,8 @@ See ![Locale Setup](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-
 Now it's time to install all the tools we downloaded!
 Each setup program should ask you where to install it.
 Please take care to install them into correct locations.
-if unsure please again see ![Directory structure] to figure out
-where to install.
+if unsure please again see [Directory structure](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/directories.md)
+to figure out where to install.
 
 Not all of the tools need to be install into these locations,
 the only exceptions are Visual Studio Code and 7-zip,
@@ -90,17 +90,17 @@ but for the sake of completenes I put them all into D:\Github\Install
 **Step 7**
 
 Next we need to add our tools to PATH.
-See ![PATH Setup](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/path.md)
+See [PATH Setup](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/path.md)
 
 
 **Step 8**
 
 Now we have the tools, and it's time to configure them so that they work the way we told them!
 
-See ![This link](![Link](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/prepare%20MSYS2.md))
+See [This link](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/prepare%20MSYS2.md)
 to learn how to prepare MSYS2
 
-See ![This link](![Link](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/symbols.md))
+See [This link](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/symbols.md)
 to learn how to set up debugging symbols
 
 
