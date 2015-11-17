@@ -21,10 +21,10 @@ You might already have some of these tools installed on your machine,
 or you might also have some other tools that do the same thing as those
 listed here, if so then please read on carefully!
 
-There is a thing called "directory structure", which means that
-certain tools have to be installed into certain places.
+There is a thing called [Directory structure](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/directories.md)
+which means that certain tools has to be installed into certain places.
 For example you might have Visual Studio 2015 already installed in
-*C:\Program Files (x86)*
+* C:\Program Files (x86)
 
 If so then you'll have to uninstall it from that location and reinstall
 it into another location, because there are cases where code won't compile
@@ -42,10 +42,10 @@ To read more which projects depend on which tools please see [This Link](https:/
 
 **Step 2**
 
-Before installing anything, you will need a parition with letter "D"
-on your system ( D:\ ), if you do not have such partition re-assign existing one to "D"
-or if you have only one partition (ie C:\ ) then please create new
-one and assign letter "D" to that partition.
+Before installing anything, you will need a parition with letter *"D"*
+on your system ( D:\ ), if you do not have such partition re-assign existing one to *"D"*
+or if you have only one partition (ie. C:\ ) then please create new
+one and assign letter *"D"* to that partition.
 
 If you ask why, the answer is that all the projects are configured so
 that they depend on certain settings.
@@ -53,7 +53,7 @@ that they depend on certain settings.
 **Step 3**
 
 Download my repository [link](https://github.com/codekiddy2/Visual-Studio-gtkmm)
-click on "Download ZIP" button and extract contents to D:\Github.
+click on "Download ZIP" button and extract contents to *D:\Github*
 You should end up with following:
 
 >D:\Github\Visual-Studio-gtkmm\
@@ -64,7 +64,7 @@ how to adjust projects and properties to use different paths.
 **Step 4**
 
 See [Directory structure](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/directories.md)
-to learn which additional directories you need to create inside D:\Github
+to learn which additional directories you need to create inside *D:\Github*
 Please create them before proceeding to next step!
 
 
@@ -84,7 +84,7 @@ to figure out where to install.
 
 Not all of the tools need to be install into these locations,
 the only exceptions are Visual Studio Code and 7-zip,
-but for the sake of completenes I put them all into D:\Github\Install
+but for the sake of completenes I put them all into *D:\Github\Install*
 
 
 **Step 7**
@@ -128,10 +128,17 @@ There will be a lot of packages to download, that's why we created a folder
 
 >D:\Github\Visual-Studio-gtkmm\Packages\*
 
-You download packages into ..Packages\Compressed folder and extract them into "..Packages\Extracted"
+You download packages into
+
+>..Packages\Compressed
+
+and extract them into
+
+>..Packages\Extracted
+
 then copy and paste extracted package to
 
 >D:\Github\Visual-Studio-gtkmm\projects\
 
 The point is that "..Packages\Extracted" won't be modified, while packages in "..projects" directory
-will be modified, so you'll always have a fresh copy extracted when needed.
+will be modified, so you'll always have a fresh copy extracted package when needed.

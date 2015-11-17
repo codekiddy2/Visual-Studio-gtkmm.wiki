@@ -1,8 +1,7 @@
 **Welcome to the Visual-Studio-gtkmm wiki!**
 
 These wiki pages are here to help you get started building [GTKMM 3.xx](http://www.gtkmm.org/en/)
-and all it's [dependencies](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/msvc-140/readme/images/dependency%20graph.png)
-with [Visual Studio 2015](https://www.visualstudio.com/en-us/products/vs-2015-product-editions.aspx)
+and all it's dependencies with [Visual Studio 2015](https://www.visualstudio.com/en-us/products/vs-2015-product-editions.aspx)
 
 Please note that this wiki assumes you have low background knowelege
 about compiling in general, you don't have to follow this wiki if
@@ -13,7 +12,7 @@ I will give my best to explain as much as possible.
 The wiki is split into several pages, you can switch between them
 by using the links here on the right under "Pages"
 
-For the sake of easier understanding we'll call them steps that need to be done.
+For the sake of easier understanding we'll call them steps that needs to be done.
 
 Steps should be taken in some order so here they are:
 
@@ -38,4 +37,4 @@ and why we use them so much in Visual-Studio-gtkmm
 
 Once you have development environment set up and you understand how stuff works
 you're ready to start building dependencies one by one until you finish at building GTKMM.
-Go on and read "Building" wiki page!
+Go on and read [Building](https://github.com/codekiddy2/Visual-Studio-gtkmm/wiki/Building) wiki page!
