@@ -16,7 +16,7 @@ How properties inherit each other is best explained by looking at the image belo
 
 **HINT:** right click on image and "open in new tab" to see enlarged version!
 
-[Visual Studio gtkmm](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/msvc-140/readme/images/properties%20graph.png)
+![Properties graph](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/msvc-140/readme/images/properties%20graph.png)
 
 
 Each solution/project you found in "projects" folder inherit exactly the same settings
