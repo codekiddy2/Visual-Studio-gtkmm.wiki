@@ -126,7 +126,7 @@ to the official webpage containg the package.
 
 There will be a lot of packages to download, that's why we created a folder
 
->D:\Github\Visual-Studio-gtkmm\Packages\*
+>D:\Github\Visual-Studio-gtkmm\Packages\
 
 You download packages into
 
@@ -141,4 +141,4 @@ then copy and paste extracted package to
 >D:\Github\Visual-Studio-gtkmm\projects\
 
 The point is that "..Packages\Extracted" won't be modified, while packages in "..projects" directory
-will be modified, so you'll always have a fresh copy extracted package when needed.
+will be modified, so you'll always have a fresh copy of extracted package when needed.

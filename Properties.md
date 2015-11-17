@@ -3,7 +3,7 @@
 Visual-Studio-gtkmm projects heavily depend on properties, they help configure
 settings that are common to all projects or to certain projects.
 
-To read more what they are see [This link](https://msdn.microsoft.com/en-us/library/ms171352.aspx)
+To read more what they are see [This link](https://msdn.microsoft.com/en-us/library/669zx6zc.aspx)
 
 In Visual-Studio-gtkmm each project inherits multiple properties, some of these
 are common to all projects within solution (solution level property)
@@ -22,12 +22,8 @@ How properties inherit each other is best explained by looking at the image belo
 Each solution/project you found in "projects" folder inherit exactly the same settings
 and properties in certain order depending on different things:
 * The target against which you compile (x64 or x86)
-* Build type (debug or release).
-* Also when you build, you build each solution separately, and because
-not all solutions compile with the above "raw" settings there are
-certain settings that apply only to the projects within solution, so it makes sense
-that each solution contain its own specific settings such as common include headers,
-or ie. to disable /RTCc flag under which many projects can not pass run-time check.
+* Build type (debug or release)
+* Output type (exe, dll or lib)
 
 We "Read" the above graph like so:
 
@@ -42,7 +38,7 @@ add base_dll.props to the project, which will automatically "pull" the gtk_stack
 * Finally (green colored) we add solution_name.props, ie. solution_fontconfig.props, which you then edit with
 settings specific to that solution.
 * Of course not all settings apply to entry solution but there are times when some project
-can not pass tests or it need a setting specific to that project only, Only in that case
+can not pass tests or it needs a setting specific to that project only, Only in that case
 we modify project settings individually, all other settings **MUST** be inherited by the project.
 * White colored properties are not used during compilation, their purpose is to build projects once all
 the libraries are built. There are Visual Studio project templates which you can use to build final projects,
@@ -67,4 +63,4 @@ about this project.
 * only one compiler version is used to compile
 * all outputs share exactly the same compiler settings
 * single setting modification on low level properties has indirect impact
-on all the projects.
+on all the projects, therefore saving us a lot of time.
