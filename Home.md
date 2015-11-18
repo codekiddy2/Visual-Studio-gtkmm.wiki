@@ -28,8 +28,8 @@ Without proper development environment we will not get anywhere.
 
 **Step 2**
 
-Afterwards you should read the "Properties" wiki page.
-that page will explain you what Visual Studio properties are
+Afterwards you should read the [Properties](https://github.com/codekiddy2/Visual-Studio-gtkmm/wiki/Properties)
+wiki page, that page will explain you what Visual Studio properties are
 and why we use them so much in Visual-Studio-gtkmm
 
 
