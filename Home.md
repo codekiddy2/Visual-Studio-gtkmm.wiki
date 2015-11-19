@@ -1,6 +1,6 @@
 **Welcome to the Visual-Studio-gtkmm wiki!**
 
-These wiki pages are here to help you get started building [GTKMM](http://www.gtkmm.org/en/)
+These wiki pages are here to help you get started building [GTKMM](http://www.gtkmm.org/en/),
 [GTK+](http://www.gtk.org/), [Boost](http://www.boost.org/), [Crypto++](https://www.cryptopp.com/)
 and all it's dependencies with [Visual Studio 2015](https://www.visualstudio.com/en-us/products/vs-2015-product-editions.aspx)
 
