@@ -3,20 +3,21 @@
 Here is a dependency graph showing how packages/projects depend on each other.
 
 **HINT:** right click on image and "open image in new tab" to see enlarged version!
+Alternatively save the image to desktop and open with image viewer to enlarge.
 
 ![gtkmm dpendency](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/msvc-140/readme/images/dependency%20graph.png)
 
 Beside arrows showing dependency you can also see current status by color meaning following:
 
-```
-green: Finished and/or tested solutions.
-blue: Unfinished solutions, but functional.
-purple: Suspended and no longer maintained.
-Red: These solutions might fail on run-time (be carefull).
-White: These do not exist yet but will be added one day.
-```
 
-* You are advised to understand how properties work in case you start to build
+* green: Finished and/or tested solutions.
+* blue: Unfinished solutions, but functional.
+* purple: Suspended and no longer maintained.
+* Red: These solutions might fail on run-time (better avoid them).
+* White: These do not exist yet but might be added one day.
+
+
+You are advised to understand how properties work in case you start to build
 solutions that are marked with color other than green, so that you can adjust
 them according to these simple rules.
 
@@ -32,6 +33,10 @@ before building your first project:
 * msvc-140 folder is "usually" within directory of the package, ie.
 
 >D:\Github\Visual-Studio-gtkmm\projects\"package name and version"\msvc-140
+
+or
+
+>D:\Github\Visual-Studio-gtkmm\projects\"package name and version"\build\win32\msvc-140
 
 * Each solution has a "readme file" with information what to do
 * These readme files also contain past failure notes and tell how to fix them in case they come back.

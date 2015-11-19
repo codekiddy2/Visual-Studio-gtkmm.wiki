@@ -24,7 +24,8 @@ listed here, if so then please read on carefully!
 There is a thing called [Directory structure](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/directories.md)
 which means that certain tools has to be installed into certain places.
 For example you might have Visual Studio 2015 already installed in
-* C:\Program Files (x86)
+
+>C:\Program Files (x86)
 
 If so then you'll have to uninstall it from that location and reinstall
 it into another location, because there are cases where code won't compile
@@ -35,7 +36,7 @@ on your system, so you wonder why would you need 7-zip?
 
 It's not that 7-zip is better or something but there are many cases where
 various extraction utilities don't do stuff the way we need, long story short
-please do not ignore these suggestions here, I'm serious, it's not worth frustration!
+please do not ignore these suggestions here, it's not worth frustration!
 
 To read more which projects depend on which tools please see [This Link](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/configuration.md)
 
@@ -53,8 +54,9 @@ that they depend on certain settings.
 **Step 3**
 
 Download my repository [link](https://github.com/codekiddy2/Visual-Studio-gtkmm)
-click on "Download ZIP" button and extract contents to *D:\Github*
-You should end up with following:
+click on "Download ZIP" button and extract contents ( not top folder )
+to *D:\Github\Visual-Studio-gtkmm*
+You should end up with following root directory containing projects and properties:
 
 >D:\Github\Visual-Studio-gtkmm\
 
@@ -65,7 +67,7 @@ how to adjust projects and properties to use different paths.
 
 See [Directory structure](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/directories.md)
 to learn which additional directories you need to create inside *D:\Github*
-Please create them before proceeding to next step!
+Please create them before proceeding to next step.
 
 
 **Step 5**
@@ -73,6 +75,8 @@ Please create them before proceeding to next step!
 We need to set up system locale
 See [Locale Setup](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/locale.md)
 
+System local might change your keyboard settings, you can set your keyboard back
+to previous settings but system locale should be as told in above link.
 
 **Step 7**
 
@@ -83,7 +87,11 @@ if unsure please again see [Directory structure](https://github.com/codekiddy2/V
 to figure out where to install.
 
 Not all of the tools need to be install into these locations,
-the only exceptions are Visual Studio Code and 7-zip,
+the only exceptions are: 
+* Visual Studio Code
+* 7-zip
+* Windows debuggings symbols
+
 but for the sake of completenes I put them all into *D:\Github\Install*
 
 

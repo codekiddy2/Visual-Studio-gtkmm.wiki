@@ -1,6 +1,7 @@
 **Welcome to the Visual-Studio-gtkmm wiki!**
 
-These wiki pages are here to help you get started building [GTKMM 3.xx](http://www.gtkmm.org/en/)
+These wiki pages are here to help you get started building [GTKMM](http://www.gtkmm.org/en/)
+[GTK+](http://www.gtk.org/), [Boost](http://www.boost.org/), [Crypto++](https://www.cryptopp.com/)
 and all it's dependencies with [Visual Studio 2015](https://www.visualstudio.com/en-us/products/vs-2015-product-editions.aspx)
 
 Please note that this wiki assumes you have low background knowelege
@@ -23,7 +24,7 @@ The very first step is to start by reading [Preparation](https://github.com/code
 wiki page first.
 that page will help you to set up your [development environment](https://en.wikipedia.org/wiki/Deployment_environment)
 
-Without proper development environment we will not get anywhere.
+Without proper development environment setup we might not come to far.
 
 
 **Step 2**

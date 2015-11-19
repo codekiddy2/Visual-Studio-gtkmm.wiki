@@ -9,12 +9,13 @@ In Visual-Studio-gtkmm each project inherits multiple properties, some of these
 are common to all projects within solution (solution level property)
 some are common to dll's, some are common to debug/release build and so on and so forth.
 
-The difference between building so many projects without properties or with is like walking around the globe
-by foot vs flying by plane.
+The difference between building so many projects without properties or with them
+is like ie. walking around the globe by foot vs flying by plane.
 
 How properties inherit each other is best explained by looking at the image below:
 
 **HINT:** right click on image and "open in new tab" to see enlarged version!
+Alternatively save the image to desktop and open with image viewer to enlarge.
 
 ![Properties graph](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/msvc-140/readme/images/properties%20graph.png)
 
