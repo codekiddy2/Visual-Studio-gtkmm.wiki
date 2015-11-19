@@ -57,6 +57,8 @@ You will need to check following macros found in certain properties:
 * **REPO_DIR** (the path to the repository)
 * **SRC_DIR**  (the path to the sources)
 
+You might also need to check preprocessor macros (ex. targeted Windows version)
+
 Eventhough these macros are already set, checking them does not cost much time.
 The Drive and Repo directory macros are set only once, while sources directory must be set for
 each solution separately.
