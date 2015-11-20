@@ -23,7 +23,7 @@ them according to these simple rules.
 
 It's worth noting in the image above that some of the projects are optional such as
 pcre and freeglut, also some optional packages might have their dependencies,
-some projects are just single headers such as unistd and dirnet,
+some projects are just single headers such as unistd and dirent,
 however majority of packages are required.
 
 Now when you understand how to resolve dependencies and in which order to build read following

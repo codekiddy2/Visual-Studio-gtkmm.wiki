@@ -66,8 +66,9 @@ how to adjust projects and properties to use different paths.
 **Step 4**
 
 See [Directory structure](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/directories.md)
-to learn which additional directories you need to create inside *D:\Github*
-Please create them before proceeding to next step.
+to learn how directories will ( or should ) be created in *D:\Github*
+Some will be created during tools installment, some during build process
+and some must be create manualy. ( Packages and Install )
 
 
 **Step 5**
