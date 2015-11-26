@@ -10,10 +10,10 @@ Alternatively save the image to desktop and open with image viewer to enlarge.
 Beside arrows showing dependency you can also see current status by color meaning following:
 
 
-* green: Finished and/or tested solutions.
+* green: Partialy tested solutions.
 * blue: Unfinished solutions, but functional.
 * purple: Suspended and no longer maintained.
-* Red: These solutions might fail on run-time (better avoid them).
+* Red: Troubling (better avoid them).
 * White: These do not exist yet but might be added one day.
 
 
