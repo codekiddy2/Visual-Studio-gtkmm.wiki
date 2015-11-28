@@ -3,4 +3,4 @@
     under the terms of the GNU Free Documentation License, Version 1.3
     or any later version published by the Free Software Foundation;
     with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
-    A copy of the license can be found on the ![GNU site](http://www.gnu.org/licenses/fdl.html)
+    A copy of the license can be found on the [GNU site](http://www.gnu.org/licenses/fdl.html)
