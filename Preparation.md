@@ -7,15 +7,16 @@ Here is a list of tools that we need, please download
 only latest stable version of tools.
 Do not install any of them yet.
 
-* Visual Studio 2015 [link](https://www.visualstudio.com/en-us/products/vs-2015-product-editions.aspx)
-* Visual Studio Code [link](https://code.visualstudio.com/)
+* Visual Studio 2015 [homepage](https://www.visualstudio.com/) [download](https://www.visualstudio.com/downloads/download-visual-studio-vs)
+* Visual Studio Code [homepage](https://code.visualstudio.com/) [download](https://code.visualstudio.com/Download)
 * Windows debugging symbols [link](https://msdn.microsoft.com/en-us/windows/hardware/gg463028.aspx)
-* CMake [link](https://cmake.org/)
-* nasm assembler [link](http://www.nasm.us/)
+* CMake [homepage](https://cmake.org/) [download](https://cmake.org/download/)
+* nasm assembler [homepage](http://www.nasm.us) [download](http://www.nasm.us/pub/nasm/releasebuilds)
 * mozilla-build [link](https://wiki.mozilla.org/MozillaBuild)
-* Python3 [link](https://www.python.org/)
+* Python3 [homepage](https://www.python.org/) [download](https://www.python.org/downloads/windows/)
 * 7-Zip [link](http://www.7-zip.org/)
 * MSYS2 [link](https://msys2.github.io/)
+* Perl [homepage](https://www.perl.org/) [download](http://www.activestate.com/activeperl/downloads)
 
 You might already have some of these tools installed on your machine,
 or you might also have some other tools that do the same thing as those
@@ -48,8 +49,13 @@ on your system ( D:\ ), if you do not have such partition re-assign existing one
 or if you have only one partition (ie. C:\ ) then please create new
 one and assign letter *"D"* to that partition.
 
-If you ask why, the answer is that all the projects are configured so
+If you ask why, the answer is that all the projects are pre-configured so
 that they depend on certain settings.
+
+Of course you can use different partition and even different instalation path
+but in that case you'll also have to reconfigure a lot of things which are
+currently not covered in this wiki.
+
 
 **Step 3**
 
@@ -60,13 +66,14 @@ You should end up with following root directory containing projects and properti
 
 >D:\Github\Visual-Studio-gtkmm\
 
-Again, it is important that not to extract somewhere else unless you understand
+Again, it is important not to extract somewhere else unless you understand
 how to adjust projects and properties to use different paths.
+
 
 **Step 4**
 
 See [Directory structure](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/directories.md)
-to learn how directories will ( or should ) be created in *D:\Github*
+to learn how directories will ( or should ) be created in *D:\Github*.
 Some will be created during tools installment, some during build process
 and some must be create manualy. ( Packages and Install )
 
@@ -79,6 +86,10 @@ See [Locale Setup](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-1
 System local might change your keyboard settings, you can set your keyboard back
 to previous settings but system locale should be as told in above link.
 
+There is an issue where code might not compile correctly with system locale
+other than mentioned.
+
+
 **Step 7**
 
 Now it's time to install all the tools we downloaded!
@@ -87,20 +98,27 @@ Please take care to install them into correct locations.
 if unsure please again see [Directory structure](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/directories.md)
 to figure out where to install.
 
-Not all of the tools need to be install into these locations,
+Not all of the tools need to be installed into these locations,
 the only exceptions are: 
 * Visual Studio Code
 * 7-zip
 * Windows debuggings symbols
 
-but for the sake of completenes I put them all into *D:\Github\Install*
+but for the sake of completenes I've put them all into *D:\Github\Install*
 
 
 **Step 7**
 
-Next we need to add our tools to PATH.
-See [PATH Setup](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/path.md)
+Next we need to set up PATH environment variable.
 
+At this point it's time you decide how many configurations you intend to build, ie.
+only Debug for 64 bit Windows?, only Release for 32 bit Windows? or multiple configurations?
+
+If you are about to build multiple configurations then modifying the PATH variable is bad,
+because you won't be able to run tests against multiple configurations, in this case it's better
+to modify PATH directly in debugger settings in Visual Studio.
+
+Depending on build type you can add tools to PATH, see [PATH Setup](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/path.md)
 
 **Step 8**
 
@@ -112,42 +130,6 @@ to learn how to prepare MSYS2
 See [This link](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/symbols.md)
 to learn how to set up debugging symbols
 
+See [This link](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/visualstudio.md)
+to learn how to set up most useful options in Visual Studio
 
-**Step 9**
-
-Now we have all but the actual code which to compile, (we'll call them packages from now on)
-Each package has it's version number, and it's important you compile only those
-package versions for which the projects has been configured!
-
-While visiting official websites providing these packages you might see that there is a
-newer version of package available, but please refrain from downloading package versions
-other than mentioned to avoid frustration.
-
-Some newer version packages simply do not work.
-
-I'm updating projects every few weeks or month's to compile latest available sources.
-
-Each solution contains at least one readme file, each of these readme files has the same
-name and version as the actual package needed to build solution.
-
-You need to read latest version readme file, there is everything you need including download link
-to the official webpage containg the package.
-
-There will be a lot of packages to download, that's why we created a folder
-
->D:\Github\Visual-Studio-gtkmm\Packages\
-
-You download packages into
-
->..Packages\Compressed
-
-and extract them into
-
->..Packages\Extracted
-
-then copy and paste extracted package to
-
->D:\Github\Visual-Studio-gtkmm\projects\
-
-The point is that "..Packages\Extracted" won't be modified, while packages in "..projects" directory
-will be modified, so you'll always have a fresh copy of extracted package when needed.

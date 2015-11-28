@@ -2,11 +2,14 @@
 
 These wiki pages are here to help you get started building [GTKMM](http://www.gtkmm.org/en/),
 [GTK+](http://www.gtk.org/), [Boost](http://www.boost.org/), [Crypto++](https://www.cryptopp.com/)
-and all it's dependencies with [Visual Studio 2015](https://www.visualstudio.com/en-us/products/vs-2015-product-editions.aspx)
+and all it's dependencies with [Visual Studio](https://www.visualstudio.com/)
 
-Please note that this wiki assumes you have low background knowelege
-about compiling in general, you don't have to follow this wiki if
-you feel you're skilled enough to figure out things on your own.
+You don't have to follow this wiki if you feel you're skilled enough
+to figure out things on your own.
+
+Also note that project configurations and latest testings has been
+performed on Windows 10 with Visual Studio 2015, however older
+version of Windows or Visual Studio should not be a problem.
 
 I will give my best to explain as much as possible.
 
@@ -29,12 +32,20 @@ Without proper development environment setup we might not come to far.
 
 **Step 2**
 
+Now that you have tools in place, it's time to obtains sources.
+Visit [Packages](https://github.com/codekiddy2/Visual-Studio-gtkmm/wiki/Packages) wiki page
+
+That page will help you to download correct sources and also explain how to merge them
+into Visual-Studio-gtkmm.
+
+**Step 3**
+
 Afterwards you should read the [Properties](https://github.com/codekiddy2/Visual-Studio-gtkmm/wiki/Properties)
 wiki page, that page will explain you what Visual Studio properties are
 and why we use them so much in Visual-Studio-gtkmm
 
 
-**Step 3**
+**Step 4**
 
 Once you have development environment set up and you understand how stuff works
 you're ready to start building dependencies one by one until you finish at building GTKMM.

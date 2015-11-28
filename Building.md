@@ -63,9 +63,10 @@ Eventhough these macros are already set, checking them does not cost much time.
 The Drive and Repo directory macros are set only once, while sources directory must be set for
 each solution separately.
 
-Keep in mind that there are some projects which can not be built by just hitting the "Build" button
-and expecting Visual Studio will do the rest, some sources need to be configured by using
-configuration files which you will find in configuration directory inside msvc-140 folder.
+There are some projects which has been "configured" by using configuration files found
+in configuration directory inside msvc-140 folder.
+
+At present only libffi needs configuration.
 
 You can see which projects need configuration [here](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/configuration.md)
 
@@ -75,5 +76,11 @@ of errors.
 
 This should be enough information to let you get started, there is much more to read for each project whithin
 solution.
+
+Also in case of troubles there are few specific readme files found in:
+
+>D:\Github\Visual-Studio-gtkmm\Readme
+
+You might find them useful for what ever reason.
 
 Good luck!
