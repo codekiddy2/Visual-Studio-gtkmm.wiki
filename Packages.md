@@ -48,7 +48,7 @@ These links are also available within solutions, inside readme
 files, so you can either download all of them now, or download one by one
 as you progress trough dependecy tree.
 
-The easyiest way to figure out which package versions to download is to
+The easiest way to figure out which package versions to download is to
 open "D:\Github\Visual-Studio-gtkmm\projects" in Windows explorer.
 
 download into:
@@ -59,50 +59,95 @@ download into:
 **Step 2**
 
 [atk](http://ftp.gnome.org/pub/GNOME/sources/atk/)
+
 [atkmm](http://ftp.gnome.org/pub/GNOME/sources/atkmm/)
+
 [boost](http://www.boost.org/)
+
 [bzip2](http://www.bzip.org/)
+
 [cairo](http://cairographics.org/releases/)
+
 [cairomm](http://cairographics.org/releases/)
+
 [adwaita-icons-theme](http://ftp.gnome.org/pub/GNOME/sources/adwaita-icon-theme/)
+
 [hicolor-icons-theme](http://freedesktop.org/wiki/Software/icon-theme/)
+
 [crypto++](https://www.cryptopp.com/)
+
 [dirent](http://softagalleria.net/dirent.php)
+
 [expat](http://expat.sourceforge.net/)
+
 [fontconfig](http://www.freedesktop.org/software/fontconfig/release/)
+
 [freeglut](http://freeglut.sourceforge.net/)
+
 [freetype](http://freetype.org/download.html)
+
 [gdk-pixbuf](http://ftp.acc.umu.se/pub/GNOME/sources/gdk-pixbuf/)
+
 [gettext](ftp://ftp.gnu.org/pub/gnu/gettext/)
+
 [glib](http://ftp.acc.umu.se/pub/GNOME/sources/glib/)
+
 [glibmm](http://ftp.acc.umu.se/pub/GNOME/sources/glibmm/)
+
 [goocanvas](http://ftp.acc.umu.se/pub/GNOME/sources/goocanvas/)
+
 [goocanvasmm](http://ftp.acc.umu.se/pub/GNOME/sources/goocanvasmm/)
+
 [gstreamer](http://ftp.acc.umu.se/pub/GNOME/sources/gstreamer/)
+
 [gstreamermm](http://ftp.acc.umu.se/pub/GNOME/sources/gstreamermm/)
+
 [gtk+](http://ftp.acc.umu.se/pub/GNOME/sources/gtk+/)
+
 [gtkmm](http://ftp.acc.umu.se/pub/GNOME/sources/gtkmm/)
+
 [harbuzz](http://www.freedesktop.org/wiki/Software/HarfBuzz/)
+
 [icu](http://site.icu-project.org/download)
+
 [jasper](https://www.ece.uvic.ca/~frodo/jasper/)
+
 [jbigkit](https://www.cl.cam.ac.uk/~mgk25/jbigkit/)
+
 [libepoxy](https://github.com/Nephatrine/libepoxy)
+
 [libffi](https://sourceware.org/libffi/)
+
 [libiconv](http://ftp.gnu.org/gnu/libiconv/)
+
 [libjpeg-turbo](http://libjpeg-turbo.virtualgl.org/)
+
 [libpng](http://www.libpng.org/pub/png/libpng.html)
+
 [libsigc++](http://libsigc.sourceforge.net/)
+
 [libxml2](http://www.xmlsoft.org/)
+
 [pango](http://ftp.acc.umu.se/pub/GNOME/sources/pango/)
+
 [pangomm](http://ftp.acc.umu.se/pub/GNOME/sources/pangomm/)
+
 [pcre](http://www.pcre.org/)
+
 [pcre2](http://www.pcre.org/)
+
 [pixman](http://cairographics.org/releases/)
+
 [pkg-config](http://pkgconfig.freedesktop.org/releases/)
+
 [readline](https://cnswww.cns.cwru.edu/php/chet/readline/rltop.html)
+
 [tiff](http://www.remotesensing.org/libtiff/)
+
 [wineditline](http://mingweditline.sourceforge.net/)
+
 [liblzma](http://tukaani.org/xz/)
+
 [zlib](http://www.zlib.net/)
 
 
@@ -124,6 +169,7 @@ This is yet another reason why we created folder
 >D:\Github\Visual-Studio-gtkmm\projects\Extracted
 
 After extraction you can check that contents are extracted correctly.
+If you do something wrong likely errors are "can't find source file"
 
 Once done copy extracted package into projects directory, which will merge
 extracted folder containing sources with solutions in projects directory.

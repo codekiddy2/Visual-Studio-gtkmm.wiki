@@ -17,7 +17,7 @@ Here is an example how this inheritance looks like in Properties manager, in Vis
 **HINT:** right click on image and "open in new tab" to see enlarged version!
 Alternatively save the image to desktop and open with image viewer to enlarge.
 
-![Properties inheritance](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/msvc-140/readme/images/inheritance%20sample.png)
+![Properties inheritance](https://raw.githubusercontent.com/codekiddy2/Visual-Studio-gtkmm/msvc-140/readme/images/Inheritance-sample.png)
 
 Here is short description of the above image for each property page:
 
