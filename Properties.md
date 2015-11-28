@@ -27,8 +27,7 @@ Here is short description of the above image for each property page:
 * base_release_64: in this example defines builds for 64 bit architecture settings
 * stack_gtk+: defines settings common to GTK+ stack including all dependencies.
 * base_dll: defines settings for project type. in this example the DLL
-* project_gendef: this could also be project_test or project_tools, it defines output directory as well
-as some specific settings to group of projects across entry stack.
+* project_test: defines settings common to all test projects
 * solution_gtkmm: defines settings common to all projects within solution
 * Release | x64: finally project itself, if you need to override anything specific to project do so here.
 
