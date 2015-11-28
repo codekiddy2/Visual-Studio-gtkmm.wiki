@@ -56,6 +56,8 @@ Of course you can use different partition and even different instalation path
 but in that case you'll also have to reconfigure a lot of things which are
 currently not covered in this wiki.
 
+In total you might need around 20+ GB of free disk space
+
 
 **Step 3**
 
