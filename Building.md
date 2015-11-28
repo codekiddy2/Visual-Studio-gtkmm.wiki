@@ -66,7 +66,7 @@ each solution separately.
 There are some projects which has been "configured" by using configuration files found
 in configuration directory inside msvc-140 folder.
 
-At present only libffi needs configuration.
+At present only libffi needs configuration prior to build.
 
 You can see which projects need configuration [here](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/configuration.md)
 
