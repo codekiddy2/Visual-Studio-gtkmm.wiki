@@ -110,7 +110,7 @@ There are causes where code might not compile correctly with system locale
 other than mentioned.
 
 
-**Step 7**
+**Step 6**
 
 Now it's time to install all the tools we downloaded!
 Each setup program should ask you where to install it.
