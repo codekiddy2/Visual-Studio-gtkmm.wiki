@@ -4,7 +4,7 @@ These wiki pages are here to help you get started building [GTKMM](http://www.gt
 [GTK+](http://www.gtk.org/), [Boost](http://www.boost.org/), [Crypto++](https://www.cryptopp.com/)
 and all it's dependencies with [Visual Studio](https://www.visualstudio.com/)
 
-You don't have to follow this wiki if you feel you're skilled enough
+You don't have to follow this wiki if you feel comfortable enough
 to figure out things on your own.
 
 Also note that project configurations and latest testings has been
