@@ -74,6 +74,17 @@ See readme of solution in question to learn how to configure (it's not hard)
 It is possible that some of these files are outdated so you may need to check their contents in case
 of errors.
 
+Beside "regular" readme files specific to the package version there are 2 other kind
+of readme files attached to each solution:
+
+* fundamental.md
+* troubleshooting.md
+
+The "fundamental.md" should be your next step from here, it explains some details not covered in this
+wiki, you can read the file while working in solution.
+
+The "troubleshooting.md" contains a list of possible troubles and gives general suggestions on how to fix them.
+
 This should be enough information to let you get started, there is much more to read for each project whithin
 solution.
 
