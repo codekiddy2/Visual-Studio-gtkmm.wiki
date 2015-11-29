@@ -175,4 +175,5 @@ Once done copy extracted package into projects directory, which will merge
 extracted folder containing sources with solutions in projects directory.
 
 There is no possibility to override anything since projects and solutions are
-all put into msvc-140 folder.
+all put into msvc-140 folder, only exception is ICU package, therefore safer
+option is to no override anything.
