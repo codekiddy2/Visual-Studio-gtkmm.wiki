@@ -61,7 +61,25 @@ In total you might need around 20+ GB of free disk space
 
 **Step 3**
 
-Download my repository [link](https://github.com/codekiddy2/Visual-Studio-gtkmm)
+There are 2 ways to download Visual-Studio-gtkmm, by using GitHub for Windows
+or by downloding a zip file.
+
+The difference is as follows:
+
+By using GitHub for Windows you will be able to simplify update of repository and
+rebuild / relink updated components only, granting you latest features and fixes.
+
+By downloading a zipped file, you can still update but having control on what
+exactly to update is a bit of overhead.
+
+The benefit of staying up to date is significant, sooner or later you might encounter
+whatever problem with libraries, and if so, knowing what excatly is going on is hard.
+
+If you wish to use GitHub client for download see [this](https://desktop.github.com/).
+For help about using GitHub desktop see [this](https://help.github.com/desktop/guides/getting-started/).
+See below where to clone repository..
+
+Else if you do not care about updates, download repository [link](https://github.com/codekiddy2/Visual-Studio-gtkmm)
 click on "Download ZIP" button and extract contents ( not top folder )
 to *D:\Github\Visual-Studio-gtkmm*
 You should end up with following root directory containing projects and properties:
