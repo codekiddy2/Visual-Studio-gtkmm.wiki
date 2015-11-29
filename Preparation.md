@@ -77,7 +77,7 @@ how to adjust projects and properties to use different paths.
 See [Directory structure](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/directories.md)
 to learn how directories will ( or should ) be created in *D:\Github*.
 Some will be created during tools installment, some during build process
-and some must be create manualy. ( Packages and Install )
+and some must be created manually. ( Packages and Install )
 
 
 **Step 5**
@@ -85,10 +85,10 @@ and some must be create manualy. ( Packages and Install )
 We need to set up system locale
 See [Locale Setup](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/locale.md)
 
-System local might change your keyboard settings, you can set your keyboard back
+System locale might change your keyboard settings, you can set your keyboard back
 to previous settings but system locale should be as told in above link.
 
-There is an issue where code might not compile correctly with system locale
+There are causes where code might not compile correctly with system locale
 other than mentioned.
 
 
@@ -124,7 +124,7 @@ Depending on build type you can add tools to PATH, see [PATH Setup](https://gith
 
 **Step 8**
 
-Now we have the tools, and it's time to configure them so that they work the way we told them!
+Now we have tools, and it's time to configure them so that they work the way we told them!
 
 See [This link](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/prepare%20MSYS2.md)
 to learn how to prepare MSYS2
@@ -134,4 +134,3 @@ to learn how to set up debugging symbols
 
 See [This link](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/visualstudio.md)
 to learn how to set up most useful options in Visual Studio
-

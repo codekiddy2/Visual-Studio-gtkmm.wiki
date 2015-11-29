@@ -28,6 +28,7 @@ Here is short description of the above image for each property page:
 * stack_gtk+: defines settings common to GTK+ stack including all dependencies.
 * base_dll: defines settings for project type. in this example the DLL
 * project_test: defines settings common to all test projects
+* stack_gtkmm: defines settings common to C++ bindings of GTK+ (gtkmm, atkmm ...)
 * solution_gtkmm: defines settings common to all projects within solution
 * Release | x64: finally project itself, if you need to override anything specific to project do so here.
 
@@ -48,7 +49,7 @@ and properties in certain order depending on different things:
 
 We "Read" the above graph like so:
 
-(**NOTE:** following steps are already set, no need to change anything)
+**NOTE:** following steps are already set, no need to change anything
 
 * Red colored properties are first which are added first to the project, of course we do not
 add them all, instead we choose our target and build type, ie. debug x64, and then
