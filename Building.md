@@ -10,7 +10,7 @@ Alternatively save the image to desktop and open with image viewer to enlarge.
 Beside arrows showing dependency you can also see current status by color meaning following:
 
 
-* green: Partialy tested solutions.
+* green: all tests passed for 64 bit configuration, both debug and release on Windows 10.
 * blue: Unfinished solutions, but functional.
 * purple: Suspended and no longer maintained.
 * Red: Troubling (better avoid them).
