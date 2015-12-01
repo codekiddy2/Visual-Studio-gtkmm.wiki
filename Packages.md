@@ -56,7 +56,7 @@ download into:
 **Step 2**
 
 Package | Version | Homepage
-----------------------------
+------- | ------- | --------
 atk | 2.18.0 | [atk](http://ftp.gnome.org/pub/GNOME/sources/atk/)
 
 atkmm | 2.24.1 | [atkmm](http://ftp.gnome.org/pub/GNOME/sources/atkmm/)
