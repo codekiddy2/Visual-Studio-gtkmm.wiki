@@ -1,17 +1,20 @@
 **Welcome to the Visual-Studio-gtkmm wiki!**
 
 These wiki pages are here to help you get started building [GTKMM](http://www.gtkmm.org/en/),
-[GTK+](http://www.gtk.org/), [Boost](http://www.boost.org/), [Crypto++](https://www.cryptopp.com/)
-and all it's dependencies with [Visual Studio](https://www.visualstudio.com/)
+[GTK+](http://www.gtk.org/), [Boost](http://www.boost.org/), [Crypto++](https://www.cryptopp.com/),
+[ICU](http://site.icu-project.org/) and all it's dependencies with [Visual Studio](https://www.visualstudio.com/)
 
 You don't have to follow this wiki if you feel comfortable enough
 to figure out things on your own.
 
-Also note that project configurations and latest testings has been
-performed on Windows 10 with Visual Studio 2015, however older
-version of Windows or Visual Studio should not be a problem.
+Please note that this wiki might not be 100% accurate because there might be
+repository updates without updating the wiki.
 
-I will give my best to explain as much as possible.
+Also note that project configurations and latest testings has been
+performed on Windows 10 Enterprise with Visual Studio 2015 Enterprise,
+however older version/edition of Windows should not be a problem.
+
+I will give my best to explain the basics as much as possible.
 
 The wiki is split into several pages, you can switch between them
 by using the links here on the right under "Pages"

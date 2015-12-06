@@ -1,6 +1,18 @@
 **How to build?**
 
-Here is a dependency graph showing how packages/projects depend on each other.
+QUICK START:
+
+There is a master solution in projects directory, all you need to do is build that solution,
+it will perform initial setup, download and extract sources and do all the stuff you need.
+including configure some projects/sources with GNU autotools.
+
+Currently 'master' solution only performs initial job, work is in progress to make the entry
+build process do the job with single button click.
+
+It will take some time to complete, make sure you don't interupt the process!
+When done you can have a look on dependency graph in master solution to see how to proceed.
+
+Here is a screenshot of that graph showing how packages/projects depend on each other.
 
 **HINT:** right click on image and "open image in new tab" to see enlarged version!
 Alternatively save the image to desktop and open with image viewer to enlarge.
@@ -10,12 +22,11 @@ Alternatively save the image to desktop and open with image viewer to enlarge.
 Beside arrows showing dependency you can also see current status by color meaning following:
 
 
-* green: all tests passed for 64 bit configuration, both debug and release on Windows 10.
+* green: all tests passed for debug/release 64 bit configuration and debug x86, on Windows 10.
 * blue: Unfinished solutions, but functional.
 * purple: Suspended and no longer maintained.
 * Red: Troubling (better avoid them).
 * White: These do not exist yet but might be added one day.
-
 
 You are advised to understand how properties work in case you start to build
 solutions that are marked with color other than green, so that you can adjust
@@ -66,9 +77,10 @@ each solution separately.
 There are some projects which has been "configured" by using configuration files found
 in configuration directory inside msvc-140 folder.
 
-At present only libffi needs configuration prior to build.
+At present only libffi needs configuration prior to build, and you are not required to perform any
+kind of configuration, since there are projects withing master solution which do all this automatically.
 
-You can see which projects need configuration [here](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/configuration.md)
+You can see which projects needed configuration [here](https://github.com/codekiddy2/Visual-Studio-gtkmm/blob/msvc-140/readme/configuration.md)
 
 See readme of solution in question to learn how to configure (it's not hard)
 It is possible that some of these files are outdated so you may need to check their contents in case
