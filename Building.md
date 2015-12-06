@@ -1,6 +1,6 @@
 **How to build?**
 
-QUICK START:
+**QUICK START:**
 
 There is a master solution in projects directory, all you need to do is build that solution,
 it will perform initial setup, download and extract sources and do all the stuff you need.
@@ -73,6 +73,9 @@ You might also need to check preprocessor macros (ex. targeted Windows version)
 Eventhough these macros are already set, checking them does not cost much time.
 The Drive and Repo directory macros are set only once, while sources directory must be set for
 each solution separately.
+
+There are macros defined in properties which have sufix '_M', this set of macros is used
+for MSYS2 environment, other macros are used for MS-Build system.
 
 There are some projects which has been "configured" by using configuration files found
 in configuration directory inside msvc-140 folder.

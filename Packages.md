@@ -2,7 +2,7 @@
 
 **UPDATE:**
 You are not required to follow this page and download packages manaully, since there is a master solution
-with project that automatically downloads, extracts and set's up all you need withing Visual
+with project that automatically downloads, extracts and set's up all you need within Visual
 studio such as configuring with GNU autotools and installing stuff.
 
 Use following information in case if 'master' solution does not do the job as expected.

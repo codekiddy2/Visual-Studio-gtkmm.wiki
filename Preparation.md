@@ -29,7 +29,7 @@ To compile you will need Visual Studio Enterprise edition, but later for library
 any kind of visual studio will do.
 
 Why Enterprise? actually currently only 'master' solution requires Enterprise edition, this
-is because of graphs and visualisation, and there will more such graphs in the near future.
+is because of graphs and visualisation, and there will be more such graphs in the near future.
 You can create your own master solution to avoid Enterprise, but this wiki will not cover this process.
 
 It is also possible to compile for older Visual Studio (minimum version VS 2010), however compilation must be 
